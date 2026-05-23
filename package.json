@@ -1,0 +1,38 @@
+{
+  "name": "deepdarkcti-parser",
+  "version": "0.1.0",
+  "description": "Parses the fastfire/deepdarkCTI GitHub markdown index into typed JSON. 19 categories: ransomware gangs, dark markets, criminal forums, infostealer/threat-actor Telegram, researcher Twitter, and more.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm run test"
+  },
+  "keywords": ["deepdarkcti", "osint", "cti", "darkweb", "ransomware", "telegram", "markdown-parser"],
+  "author": "Pranith Jain",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pranith-Jain/deepdarkcti-parser.git"
+  },
+  "bugs": { "url": "https://github.com/Pranith-Jain/deepdarkcti-parser/issues" },
+  "homepage": "https://github.com/Pranith-Jain/deepdarkcti-parser#readme",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": { "node": ">=18" }
+}
