@@ -5,7 +5,7 @@
 
 Parses the [fastfire/deepdarkCTI](https://github.com/fastfire/deepdarkCTI) markdown index into typed JSON. 18 categories: ransomware gangs, dark markets, criminal forums, infostealer + threat-actor Telegram, researcher + threat-actor Twitter, dark-web search engines, phishing, MaaS, RATs, exploit sources, malware sample repos, Discord servers, defacement archives, and more.
 
-Originally extracted from the [pranithjain.com](https://pranithjain.com) threat-intel platform, where it powers the `/threatintel/deepdarkcti` index view.
+Originally extracted from the [pranithjain.qzz.io](https://pranithjain.qzz.io) threat-intel platform, where it powers the `/threatintel/deepdarkcti` index view.
 
 ## Install
 
